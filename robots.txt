@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://crossstreetadmin.showflat.com.sg/sitemap.xml
